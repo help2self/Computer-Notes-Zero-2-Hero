@@ -1356,6 +1356,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch04-excel-grid-anatomy.svg",
+                  "alt": "MS Excel Grid, Name Box, Formula Bar and Active Cell",
+                  "cap": "चित्र 4.1: Excel Interface — Name Box, Formula Bar, Column/Row Headings और Active Cell"
+                }
+              ]
+            },
+            {
               "l": "📘 Definition",
               "c": "A6811B",
               "n": [
@@ -9354,6 +9365,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch04-cell-references.svg",
+                  "alt": "Relative, Absolute and Mixed Cell References in Excel",
+                  "cap": "चित्र 4.2: Relative (A1), Absolute ($A$1) और Mixed (A$1 / $A1) Cell Reference"
+                }
+              ]
+            },
+            {
               "l": "📘 Definition",
               "c": "A6811B",
               "n": [
@@ -14383,6 +14405,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch04-chart-types-guide.svg",
+                  "alt": "Excel Chart Selection Guide (Column, Line, Pie, Scatter)",
+                  "cap": "चित्र 4.3: Excel Chart Selection Guide — डेटा के अनुसार सही Chart कैसे चुनें"
+                }
+              ]
+            },
+            {
               "l": "📘 Definition",
               "c": "A6811B",
               "n": [
@@ -15432,6 +15465,17 @@
                 {
                   "k": "h",
                   "h": "4.16.1  Pivot Table क्या है"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch04-pivot-table-flow.svg",
+                  "alt": "Pivot Table Workflow from Raw Data to Summary",
+                  "cap": "चित्र 4.4: Pivot Table — Raw Data से बिना Formula के तुरंत Summary Report"
                 }
               ]
             },

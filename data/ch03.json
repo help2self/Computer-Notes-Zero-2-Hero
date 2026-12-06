@@ -1222,6 +1222,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch03-word-interface.svg",
+                  "alt": "MS Word User Interface Map",
+                  "cap": "चित्र 3.1: MS Word Interface — Title Bar, QAT, Ribbon, Ruler, Document Area और Status Bar"
+                }
+              ]
+            },
+            {
               "l": "Key Concept",
               "c": "1F3864",
               "n": [
@@ -7726,6 +7737,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch03-page-layout-margins.svg",
+                  "alt": "Page Layout Margins, Portrait vs Landscape Orientation",
+                  "cap": "चित्र 3.2: Page Margins और Portrait बनाम Landscape Orientation"
+                }
+              ]
+            },
+            {
               "l": "परिभाषा (Definition)",
               "c": "1F3864",
               "n": [
@@ -11363,6 +11385,17 @@
                 {
                   "k": "h",
                   "h": "14.1  Mail Merge क्या है और कब उपयोग करें"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch03-mail-merge-flow.svg",
+                  "alt": "Mail Merge 3-Part Workflow",
+                  "cap": "चित्र 3.3: Mail Merge — Main Document + Data Source से सैकड़ों Personalized Letters"
                 }
               ]
             },

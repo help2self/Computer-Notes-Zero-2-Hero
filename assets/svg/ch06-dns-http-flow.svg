@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="100%" role="img" aria-label="Internet कैसे काम करता है? (DNS + HTTP Flow)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="268" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Internet कैसे काम करता है? (DNS + HTTP Flow)</text>
+  
+  <rect x="24" y="68" width="128" height="90" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="88" y="96" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">1. Web Browser</text>
+  <text x="88" y="120" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#1e293b">Type URL:</text>
+  <text x="88" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#4f46e5">google.com</text>
+
+  <line x1="152" y1="100" x2="220" y2="100" stroke="#4f46e5" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="186" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="11" font-weight="700" fill="#4f46e5">IP?</text>
+
+  <rect x="224" y="68" width="146" height="90" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="297" y="96" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#92400e">2. DNS Server</text>
+  <text x="297" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#1e293b">Domain → IP Address</text>
+  <text x="297" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#92400e">142.250.190.78</text>
+
+  <line x1="370" y1="113" x2="438" y2="113" stroke="#10b981" stroke-width="2" marker-end="url(#arr-g)"/>
+  <text x="404" y="103" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="11" font-weight="700" fill="#065f46">HTTPS</text>
+
+  <rect x="442" y="68" width="134" height="90" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="509" y="96" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">3. Web Server</text>
+  <text x="509" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#1e293b">Webpage डेटा</text>
+  <text x="509" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#065f46">(HTML/CSS/JS)</text>
+
+  <path d="M 509 162 L 509 205 L 88 205 L 88 164" fill="none" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-g)"/>
+  <text x="300" y="197" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#065f46">4. Webpage आपकी स्क्रीन पर खुल जाता है!</text>
+  <text x="300" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">DNS = Internet की Phonebook · HTTPS = सुरक्षित (Encrypted) कनेक्शन</text>
+
+</svg>

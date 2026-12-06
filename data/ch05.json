@@ -268,6 +268,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch05-ppt-interface-views.svg",
+                  "alt": "MS PowerPoint Interface and Speaker Notes Pane",
+                  "cap": "चित्र 5.1: MS PowerPoint Interface — Slide Pane, Canvas, Speaker Notes व Status Bar"
+                }
+              ]
+            },
+            {
               "l": "Key Concept — मुख्य Interface भाग",
               "c": "1F3864",
               "n": [
@@ -894,6 +905,17 @@
                 {
                   "k": "p",
                   "h": "<b>Slide Master</b> एक मास्टर टेम्पलेट है जहाँ किया गया बदलाव (जैसे Logo, Font, Color या Footer) पूरी Presentation की सभी Slides पर एक साथ लागू हो जाता है।"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch05-slide-master-hierarchy.svg",
+                  "alt": "Slide Master Hierarchy in PowerPoint",
+                  "cap": "चित्र 5.2: Slide Master — एक जगह Logo/Theme बदलें, पूरी Presentation अपने आप अपडेट"
                 }
               ]
             },

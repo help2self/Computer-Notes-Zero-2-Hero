@@ -178,6 +178,17 @@ body {
 .prose-notes th, .prose-notes td { border: 1px solid var(--border); padding: 0.45rem 0.65rem; text-align: left; vertical-align: top; }
 .prose-notes th { background: var(--surface-alt); font-weight: 600; }
 .prose-notes code { background: var(--surface-alt); padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.85em; }
+.prose-notes .svg-fig {
+  margin: 0.85rem auto;
+  padding: 0.65rem;
+  max-width: 660px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+}
+.prose-notes .svg-fig img { display: block; width: 100%; height: auto; border-radius: 0.4rem; }
+.prose-notes .svg-fig figcaption { margin-top: 0.45rem; text-align: center; font-size: 0.82rem; font-weight: 600; color: #475569; }
 
 .callout { background: var(--surface-alt); border-left: 4px solid var(--primary); border-radius: 0 0.5rem 0.5rem 0; padding: 0.75rem 1rem; margin: 0.65rem 0; }
 .callout.c-ok { border-left-color: var(--ok); background: var(--ok-soft); }

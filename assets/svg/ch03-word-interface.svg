@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" role="img" aria-label="MS Word Interface (मुख्य भाग एक नज़र में)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="338" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">MS Word Interface (मुख्य भाग एक नज़र में)</text>
+  
+  <rect x="24" y="52" width="552" height="268" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+  <!-- Title bar & QAT -->
+  <rect x="24" y="52" width="552" height="32" rx="10" fill="#4f46e5"/>
+  <text x="40" y="73" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#e0e7ff">QAT (Save, Undo, Redo)</text>
+  <text x="340" y="73" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#ffffff">Title Bar (Document1 - Word)</text>
+
+  <!-- Ribbon -->
+  <rect x="34" y="92" width="532" height="58" rx="6" fill="#eef2ff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="46" y="112" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#312e81">Tabs:  File | Home | Insert | Layout | Review</text>
+  <text x="46" y="136" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Ribbon Groups: Clipboard · Font (B I U) · Paragraph · Styles</text>
+
+  <!-- Ruler -->
+  <rect x="34" y="156" width="532" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="300" y="172" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#475569">Horizontal Ruler (Margins व Indents)</text>
+
+  <!-- Page Area -->
+  <rect x="95" y="186" width="410" height="90" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="300" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#0f172a">Document Area / Page</text>
+  <text x="300" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">जहाँ आप Text, Table व Image लिखते हैं (Cursor |)</text>
+
+  <!-- Status Bar -->
+  <rect x="24" y="286" width="552" height="34" rx="8" fill="#1e293b"/>
+  <text x="42" y="308" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#e2e8f0">Status Bar: Page 1 of 3 · Words: 245</text>
+  <text x="558" y="308" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#e2e8f0">View Buttons | Zoom 100%</text>
+
+</svg>

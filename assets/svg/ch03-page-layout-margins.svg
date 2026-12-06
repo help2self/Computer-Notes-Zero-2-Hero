@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" role="img" aria-label="Page Layout: Margins, Portrait बनाम Landscape">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="298" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Page Layout: Margins, Portrait बनाम Landscape</text>
+  
+  <!-- Margins box -->
+  <rect x="34" y="56" width="160" height="205" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="64" y="88" width="100" height="140" rx="4" fill="#ffffff" stroke="#818cf8" stroke-dasharray="4 3" stroke-width="1.5"/>
+  <text x="114" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#312e81">Top Margin</text>
+  <text x="114" y="247" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#312e81">Bottom</text>
+  <text x="114" y="155" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">Printable</text>
+  <text x="114" y="174" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">Area</text>
+  <text x="114" y="282" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#475569">Margins (चारों ओर खाली जगह)</text>
+
+  <!-- Portrait -->
+  <rect x="242" y="64" width="120" height="175" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="302" y="145" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#065f46">Portrait</text>
+  <text x="302" y="168" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">(खड़ा Page)</text>
+  <text x="302" y="282" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#065f46">Letters, Resume</text>
+
+  <!-- Landscape -->
+  <rect x="394" y="102" width="176" height="115" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="482" y="155" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#92400e">Landscape</text>
+  <text x="482" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">(आड़ा / चौड़ा Page)</text>
+  <text x="482" y="282" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#92400e">Certificate, Wide Table</text>
+
+</svg>

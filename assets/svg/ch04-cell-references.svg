@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="100%" role="img" aria-label="Cell References: Relative, Absolute व Mixed ($)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="288" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Cell References: Relative, Absolute व Mixed ($)</text>
+  
+  <rect x="24" y="58" width="172" height="195" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="110" y="86" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#312e81">Relative (A1)</text>
+  <text x="110" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">कोई $ नहीं</text>
+  <rect x="42" y="130" width="136" height="54" rx="6" fill="#ffffff" stroke="#818cf8"/>
+  <text x="110" y="152" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#4f46e5">=A1*B1 ↓ Drag</text>
+  <text x="110" y="172" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#0f172a">=A2*B2, =A3*B3</text>
+  <text x="110" y="220" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Row व Column दोनों</text>
+  <text x="110" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">अपने आप बदलते हैं</text>
+
+  <rect x="214" y="58" width="172" height="195" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="300" y="86" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#065f46">Absolute ($A$1)</text>
+  <text x="300" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">दोनों के आगे $ (F4)</text>
+  <rect x="232" y="130" width="136" height="54" rx="6" fill="#ffffff" stroke="#34d399"/>
+  <text x="300" y="152" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#065f46">=A1*$C$1 ↓ Drag</text>
+  <text x="300" y="172" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#0f172a">=A2*$C$1 (Fixed!)</text>
+  <text x="300" y="220" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Tax Rate / GST जैसे</text>
+  <text x="300" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Fixed Cell के लिए</text>
+
+  <rect x="404" y="58" width="172" height="195" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="490" y="86" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#92400e">Mixed (A$1 / $A1)</text>
+  <text x="490" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">सिर्फ़ एक के आगे $</text>
+  <rect x="422" y="130" width="136" height="54" rx="6" fill="#ffffff" stroke="#fbbf24"/>
+  <text x="490" y="152" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#92400e">A$1 → Row Lock</text>
+  <text x="490" y="172" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#92400e">$A1 → Col Lock</text>
+  <text x="490" y="220" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Multiplication Table</text>
+  <text x="490" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">बनाने में सबसे उपयोगी</text>
+
+</svg>

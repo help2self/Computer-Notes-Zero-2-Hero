@@ -100,6 +100,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch08-upi-flow.svg",
+                  "alt": "UPI Payment Flow and Safety Rule",
+                  "cap": "चित्र 8.1: UPI Payment की प्रक्रिया और धोखाधड़ी से बचने का Golden Rule"
+                }
+              ]
+            },
+            {
               "l": "8.2.2 UPI (Unified Payments Interface)",
               "c": "1F3864",
               "n": [
@@ -416,6 +427,17 @@
                 {
                   "k": "p",
                   "h": "<b>Internet Banking</b> = बैंक की Website/App से घर बैठे खाते की सेवाएँ — Balance, Statement, धन भेजना, FD, बिल भुगतान। Login के लिए <b>User ID + Password + OTP</b> चाहिए। Mobile से करने पर <b>Mobile Banking</b>। धन भेजने के लिए पहले <b>Beneficiary</b> (प्राप्तकर्ता) जोड़ते हैं — खाता संख्या, नाम और <b>IFSC</b>।"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch08-neft-rtgs-imps.svg",
+                  "alt": "NEFT vs RTGS vs IMPS Comparison",
+                  "cap": "चित्र 8.2: NEFT, RTGS और IMPS — Limit और समय की तुलना"
                 }
               ]
             },

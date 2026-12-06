@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" role="img" aria-label="Excel Charts: कब कौन-सा Chart चुनें?">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="298" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Excel Charts: कब कौन-सा Chart चुनें?</text>
+  
+  <!-- Column Chart -->
+  <rect x="24" y="56" width="128" height="215" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="46" y="115" width="18" height="50" fill="#4f46e5" rx="2"/>
+  <rect x="74" y="85" width="18" height="80" fill="#6366f1" rx="2"/>
+  <rect x="102" y="100" width="18" height="65" fill="#818cf8" rx="2"/>
+  <text x="88" y="195" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">Column Chart</text>
+  <text x="88" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Categories की</text>
+  <text x="88" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">तुलना (Compare)</text>
+
+  <!-- Line Chart -->
+  <rect x="165" y="56" width="128" height="215" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <polyline points="185,155 210,120 235,135 268,90" fill="none" stroke="#10b981" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="185" cy="155" r="4" fill="#065f46"/><circle cx="210" cy="120" r="4" fill="#065f46"/>
+  <circle cx="235" cy="135" r="4" fill="#065f46"/><circle cx="268" cy="90" r="4" fill="#065f46"/>
+  <text x="229" y="195" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">Line Chart</text>
+  <text x="229" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">समय के साथ</text>
+  <text x="229" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Trend दिखाने हेतु</text>
+
+  <!-- Pie Chart -->
+  <rect x="306" y="56" width="128" height="215" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <circle cx="370" cy="125" r="36" fill="#fde68a" stroke="#f59e0b" stroke-width="2"/>
+  <path d="M 370 125 L 370 89 A 36 36 0 0 1 404 136 Z" fill="#f59e0b"/>
+  <path d="M 370 125 L 404 136 A 36 36 0 0 1 344 150 Z" fill="#d97706"/>
+  <text x="370" y="195" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#92400e">Pie Chart</text>
+  <text x="370" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">100% में हिस्सा</text>
+  <text x="370" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(% Share)</text>
+
+  <!-- Scatter Chart -->
+  <rect x="447" y="56" width="128" height="215" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <line x1="468" y1="160" x2="554" y2="160" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="468" y1="160" x2="468" y2="85" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="482" cy="145" r="4.5" fill="#8b5cf6"/><circle cx="498" cy="128" r="4.5" fill="#8b5cf6"/>
+  <circle cx="515" cy="122" r="4.5" fill="#8b5cf6"/><circle cx="534" cy="100" r="4.5" fill="#8b5cf6"/>
+  <text x="511" y="195" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#5b21b6">Scatter (XY)</text>
+  <text x="511" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">2 Numbers के</text>
+  <text x="511" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">बीच संबंध</text>
+
+</svg>

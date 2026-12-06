@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="100%" role="img" aria-label="Pivot Table: Raw Data से Summary Report">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="268" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Pivot Table: Raw Data से Summary Report</text>
+  
+  <rect x="22" y="64" width="150" height="150" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <text x="97" y="90" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">Raw Data Table</text>
+  <text x="97" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Date | City | Sales</text>
+  <text x="97" y="140" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Jan | Delhi | 500</text>
+  <text x="97" y="160" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Jan | Agra | 300</text>
+  <text x="97" y="180" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Feb | Delhi | 700</text>
+  <text x="97" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(1000+ Rows...)</text>
+
+  <line x1="172" y1="139" x2="208" y2="139" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="212" y="64" width="168" height="150" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="296" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">4 Pivot Areas</text>
+  <rect x="224" y="100" width="144" height="24" rx="4" fill="#fff" stroke="#818cf8"/><text x="296" y="117" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700">Filters: Date</text>
+  <rect x="224" y="128" width="144" height="24" rx="4" fill="#fff" stroke="#818cf8"/><text x="296" y="145" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700">Rows: City</text>
+  <rect x="224" y="156" width="144" height="24" rx="4" fill="#fff" stroke="#818cf8"/><text x="296" y="173" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700">Columns: Month</text>
+  <rect x="224" y="184" width="144" height="24" rx="4" fill="#fff" stroke="#818cf8"/><text x="296" y="201" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700">Values: SUM(Sales)</text>
+
+  <line x1="380" y1="139" x2="416" y2="139" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-g)"/>
+
+  <rect x="420" y="64" width="158" height="150" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="499" y="90" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">Summary Table</text>
+  <text x="499" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">City  | Total Sales</text>
+  <text x="499" y="148" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">Delhi | 1,200</text>
+  <text x="499" y="172" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">Agra  | 300</text>
+  <text x="499" y="198" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#065f46">Total | 1,500</text>
+
+  <text x="300" y="248" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">बिना किसी Formula के सेकंडों में Summary तैयार!</text>
+
+</svg>

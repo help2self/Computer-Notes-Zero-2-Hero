@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="100%" role="img" aria-label="NEFT vs RTGS vs IMPS — एक नज़र में तुलना">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="258" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">NEFT vs RTGS vs IMPS — एक नज़र में तुलना</text>
+  
+  <rect x="24" y="56" width="172" height="178" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="110" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700" fill="#312e81">NEFT</text>
+  <text x="110" y="112" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">Min: ₹1 | Max: कोई नहीं</text>
+  <text x="110" y="140" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">30-मिनट Batches</text>
+  <text x="110" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">24×7 उपलब्ध</text>
+  <text x="110" y="204" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#4f46e5">सामान्य ट्रांसफर हेतु</text>
+
+  <rect x="214" y="56" width="172" height="178" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="300" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700" fill="#92400e">RTGS</text>
+  <text x="300" y="112" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">Min: ₹2 लाख | Max: ∞</text>
+  <text x="300" y="140" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Real-Time (तुरंत)</text>
+  <text x="300" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">24×7 उपलब्ध</text>
+  <text x="300" y="204" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#92400e">बड़ी रकम (₹2L+) हेतु</text>
+
+  <rect x="404" y="56" width="172" height="178" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="490" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700" fill="#065f46">IMPS</text>
+  <text x="490" y="112" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">Min: ₹1 | Max: ₹5 लाख</text>
+  <text x="490" y="140" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">तुरंत (Instant)</text>
+  <text x="490" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">24×7 (छुट्टियों में भी)</text>
+  <text x="490" y="204" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#065f46">तेज़ मोबाइल/ऑनलाइन हेतु</text>
+
+</svg>

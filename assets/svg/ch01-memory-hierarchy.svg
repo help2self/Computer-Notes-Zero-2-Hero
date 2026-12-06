@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" role="img" aria-label="Memory Hierarchy (गति बनाम क्षमता)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="318" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Memory Hierarchy (गति बनाम क्षमता)</text>
+  
+  <!-- Pyramid levels -->
+  <polygon points="300,56 365,104 235,104" fill="#fff1f2" stroke="#f43f5e" stroke-width="2"/>
+  <text x="300" y="94" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#9f1239">Registers</text>
+
+  <polygon points="230,110 370,110 405,156 195,156" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="300" y="139" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#92400e">Cache Memory (L1/L2/L3)</text>
+
+  <polygon points="190,162 410,162 450,210 150,210" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="300" y="192" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#312e81">Primary Memory (RAM / ROM)</text>
+
+  <polygon points="145,216 455,216 500,268 100,268" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="300" y="248" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#065f46">Secondary Storage (SSD / HDD / USB)</text>
+
+  <!-- Left Arrow: Speed Up -->
+  <line x1="55" y1="260" x2="55" y2="70" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="55" y="286" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#312e81">Speed ↑</text>
+  <text x="55" y="303" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(सबसे तेज़ ऊपर)</text>
+
+  <!-- Right Arrow: Capacity Down -->
+  <line x1="545" y1="70" x2="545" y2="260" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-g)"/>
+  <text x="545" y="286" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#065f46">Capacity ↑</text>
+  <text x="545" y="303" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(सबसे बड़ा नीचे)</text>
+
+</svg>

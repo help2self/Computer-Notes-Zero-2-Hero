@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="100%" role="img" aria-label="Phishing पहचानें + 2FA + 3-2-1 Backup Rule">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="288" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Phishing पहचानें + 2FA + 3-2-1 Backup Rule</text>
+  
+  <rect x="24" y="56" width="174" height="210" rx="10" fill="#fff1f2" stroke="#f43f5e" stroke-width="2"/>
+  <text x="111" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#9f1239">🎣 Phishing Red Flags</text>
+  <text x="111" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#0f172a">नकली URL:</text>
+  <text x="111" y="132" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#9f1239">sbi-kyc-update.xyz</text>
+  <text x="111" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">• "खाता बंद होगा" का डर</text>
+  <text x="111" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">• अनजान .apk फ़ाइल</text>
+  <text x="111" y="210" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">• OTP / PIN की माँग</text>
+
+  <rect x="213" y="56" width="174" height="210" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="300" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">🔐 2FA (दोहरी सुरक्षा)</text>
+  <rect x="233" y="106" width="134" height="38" rx="6" fill="#fff" stroke="#818cf8"/>
+  <text x="300" y="130" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700">1. Strong Password</text>
+  <text x="300" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#4f46e5">+</text>
+  <rect x="233" y="172" width="134" height="38" rx="6" fill="#fff" stroke="#818cf8"/>
+  <text x="300" y="196" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700">2. OTP / Auth App</text>
+  <text x="300" y="240" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">99% Hack से बचाव!</text>
+
+  <rect x="402" y="56" width="174" height="210" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="489" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">💾 3-2-1 Backup Rule</text>
+  <text x="489" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">3 Copies</text>
+  <text x="489" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(डेटा की 3 प्रतियाँ)</text>
+  <text x="489" y="168" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">2 Media Types</text>
+  <text x="489" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(PC + External Drive)</text>
+  <text x="489" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">1 Offsite Copy</text>
+  <text x="489" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(Cloud / Google Drive)</text>
+
+</svg>

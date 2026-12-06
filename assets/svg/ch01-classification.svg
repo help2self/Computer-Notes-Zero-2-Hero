@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" role="img" aria-label="कंप्यूटर का वर्गीकरण (Classification)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="348" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">कंप्यूटर का वर्गीकरण (Classification)</text>
+  
+  <!-- Left: By Technology -->
+  <rect x="24" y="55" width="264" height="270" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="24" y="55" width="264" height="38" rx="10" fill="#4f46e5"/>
+  <text x="156" y="80" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#ffffff">1. Technology के आधार पर</text>
+
+  <rect x="40" y="108" width="232" height="60" rx="8" fill="#eef2ff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="156" y="131" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#312e81">Analog Computer</text>
+  <text x="156" y="153" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">मापन (Speedometer, Thermometer)</text>
+
+  <rect x="40" y="180" width="232" height="60" rx="8" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+  <text x="156" y="203" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#065f46">Digital Computer</text>
+  <text x="156" y="225" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">0 और 1 Binary (PC, Laptop, Phone)</text>
+
+  <rect x="40" y="252" width="232" height="60" rx="8" fill="#fffbeb" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="156" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#92400e">Hybrid Computer</text>
+  <text x="156" y="297" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Analog + Digital (ECG, Petrol Pump)</text>
+
+  <!-- Right: By Size & Power -->
+  <rect x="312" y="55" width="264" height="270" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="312" y="55" width="264" height="38" rx="10" fill="#10b981"/>
+  <text x="444" y="80" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#ffffff">2. Size व Power के आधार पर</text>
+
+  <rect x="328" y="106" width="232" height="46" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="444" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">Microcomputer (PC / Laptop)</text>
+  <text x="444" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">सबसे छोटा — 1 User के लिए</text>
+
+  <rect x="328" y="161" width="232" height="46" rx="8" fill="#eef2ff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="444" y="181" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">Minicomputer</text>
+  <text x="444" y="199" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">छोटे Office / Server (10–100 Users)</text>
+
+  <rect x="328" y="216" width="232" height="46" rx="8" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="444" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#5b21b6">Mainframe Computer</text>
+  <text x="444" y="254" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Bank, Railway — हज़ारों Users</text>
+
+  <rect x="328" y="271" width="232" height="46" rx="8" fill="#fff1f2" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="444" y="291" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#9f1239">Supercomputer (PARAM)</text>
+  <text x="444" y="309" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">सबसे तेज़ — मौसम, अंतरिक्ष, AI</text>
+
+</svg>

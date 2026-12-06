@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" role="img" aria-label="MS PowerPoint Interface (मुख्य भाग)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="318" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">MS PowerPoint Interface (मुख्य भाग)</text>
+  
+  <rect x="24" y="52" width="552" height="248" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="24" y="52" width="552" height="32" rx="10" fill="#d97706"/>
+  <text x="300" y="73" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#ffffff">Title Bar &amp; Ribbon (Home | Insert | Design | Transitions | Animations | Slide Show)</text>
+
+  <!-- Left Thumbnails -->
+  <rect x="34" y="94" width="115" height="162" rx="6" fill="#fffbeb" stroke="#fbbf24"/>
+  <text x="91" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#92400e">Slide Pane</text>
+  <rect x="46" y="124" width="90" height="44" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <text x="91" y="150" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700">1. Title</text>
+  <rect x="46" y="178" width="90" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="91" y="204" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12">2. Content</text>
+
+  <!-- Main Slide Canvas -->
+  <rect x="162" y="94" width="402" height="122" rx="6" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="363" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="17" font-weight="700" fill="#312e81">Slide Canvas (मुख्य कार्य क्षेत्र)</text>
+  <text x="363" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Title, Text Box, Images, Charts व Shapes यहाँ जुड़ते हैं</text>
+
+  <!-- Notes Pane -->
+  <rect x="162" y="222" width="402" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="363" y="244" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Speaker Notes Pane (Presenter के लिए नोट्स — Audience को नहीं दिखते)</text>
+
+  <!-- Status Bar -->
+  <rect x="24" y="266" width="552" height="34" rx="8" fill="#1e293b"/>
+  <text x="42" y="288" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#e2e8f0">Slide 1 of 6</text>
+  <text x="558" y="288" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#e2e8f0">Normal | Slide Sorter | Slide Show (F5)</text>
+
+</svg>

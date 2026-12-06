@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" role="img" aria-label="Windows Desktop, Taskbar व Window के भाग">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="338" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Windows Desktop, Taskbar व Window के भाग</text>
+  
+  <!-- Monitor Frame -->
+  <rect x="24" y="52" width="552" height="265" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <!-- Desktop Icons -->
+  <rect x="40" y="68" width="64" height="48" rx="6" fill="#ffffff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="72" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#312e81">This PC</text>
+  <text x="72" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="11" fill="#475569">Icon</text>
+
+  <rect x="40" y="126" width="64" height="48" rx="6" fill="#ffffff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="72" y="150" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#312e81">Recycle</text>
+  <text x="72" y="166" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="11" fill="#475569">Bin</text>
+
+  <!-- Active Application Window -->
+  <rect x="132" y="72" width="420" height="186" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="132" y="72" width="420" height="32" rx="8" fill="#334155"/>
+  <text x="150" y="93" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#ffffff">Title Bar (Document - Notepad)</text>
+  <text x="538" y="93" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#ffffff">_   □   ✕</text>
+  <text x="342" y="145" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">Application Window Area</text>
+  <text x="342" y="168" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Minimize (_) | Maximize (□) | Close (✕)</text>
+  <text x="342" y="192" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#475569">Desktop Background (Wallpaper)</text>
+
+  <!-- Taskbar -->
+  <rect x="24" y="275" width="552" height="42" rx="6" fill="#1e293b"/>
+  <rect x="34" y="282" width="70" height="28" rx="5" fill="#4f46e5"/>
+  <text x="69" y="301" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#ffffff">⊞ Start</text>
+  <rect x="114" y="282" width="110" height="28" rx="5" fill="#334155"/>
+  <text x="169" y="301" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#e2e8f0">🔍 Search</text>
+  <rect x="234" y="282" width="150" height="28" rx="5" fill="#334155"/>
+  <text x="309" y="301" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#e2e8f0">Pinned / Open Apps</text>
+  <rect x="394" y="282" width="172" height="28" rx="5" fill="#334155"/>
+  <text x="480" y="301" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#e2e8f0">System Tray (Wi-Fi, Time)</text>
+
+</svg>

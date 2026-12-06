@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" role="img" aria-label="Network Topologies (कंप्यूटर जुड़ने की बनावट)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="318" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Network Topologies (कंप्यूटर जुड़ने की बनावट)</text>
+  
+  <!-- Bus -->
+  <rect x="24" y="56" width="172" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="110" y="78" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">1. Bus Topology</text>
+  <line x1="44" y1="118" x2="176" y2="118" stroke="#4f46e5" stroke-width="3"/>
+  <line x1="65" y1="118" x2="65" y2="96" stroke="#4f46e5" stroke-width="2"/><circle cx="65" cy="94" r="6" fill="#4f46e5"/>
+  <line x1="110" y1="118" x2="110" y2="140" stroke="#4f46e5" stroke-width="2"/><circle cx="110" cy="142" r="6" fill="#4f46e5"/>
+  <line x1="155" y1="118" x2="155" y2="96" stroke="#4f46e5" stroke-width="2"/><circle cx="155" cy="94" r="6" fill="#4f46e5"/>
+  <text x="110" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">1 मुख्य Cable (Backbone)</text>
+
+  <!-- Star -->
+  <rect x="214" y="56" width="172" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="78" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">2. Star Topology</text>
+  <line x1="300" y1="118" x2="260" y2="96" stroke="#10b981" stroke-width="2"/>
+  <line x1="300" y1="118" x2="340" y2="96" stroke="#10b981" stroke-width="2"/>
+  <line x1="300" y1="118" x2="260" y2="140" stroke="#10b981" stroke-width="2"/>
+  <line x1="300" y1="118" x2="340" y2="140" stroke="#10b981" stroke-width="2"/>
+  <rect x="284" y="108" width="32" height="20" rx="4" fill="#10b981"/>
+  <circle cx="260" cy="96" r="6" fill="#065f46"/><circle cx="340" cy="96" r="6" fill="#065f46"/>
+  <circle cx="260" cy="140" r="6" fill="#065f46"/><circle cx="340" cy="140" r="6" fill="#065f46"/>
+  <text x="300" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Center में Hub / Switch</text>
+
+  <!-- Ring -->
+  <rect x="404" y="56" width="172" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="490" y="78" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#92400e">3. Ring Topology</text>
+  <circle cx="490" cy="118" r="26" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+  <circle cx="490" cy="92" r="6" fill="#d97706"/><circle cx="516" cy="118" r="6" fill="#d97706"/>
+  <circle cx="490" cy="144" r="6" fill="#d97706"/><circle cx="464" cy="118" r="6" fill="#d97706"/>
+  <text x="490" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">गोल घेरे में Data Token</text>
+
+  <!-- Mesh -->
+  <rect x="84" y="186" width="200" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="184" y="208" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#5b21b6">4. Mesh Topology</text>
+  <line x1="144" y1="224" x2="224" y2="224" stroke="#8b5cf6" stroke-width="1.8"/>
+  <line x1="144" y1="264" x2="224" y2="264" stroke="#8b5cf6" stroke-width="1.8"/>
+  <line x1="144" y1="224" x2="144" y2="264" stroke="#8b5cf6" stroke-width="1.8"/>
+  <line x1="224" y1="224" x2="224" y2="264" stroke="#8b5cf6" stroke-width="1.8"/>
+  <line x1="144" y1="224" x2="224" y2="264" stroke="#8b5cf6" stroke-width="1.8"/>
+  <line x1="224" y1="224" x2="144" y2="264" stroke="#8b5cf6" stroke-width="1.8"/>
+  <circle cx="144" cy="224" r="6" fill="#5b21b6"/><circle cx="224" cy="224" r="6" fill="#5b21b6"/>
+  <circle cx="144" cy="264" r="6" fill="#5b21b6"/><circle cx="224" cy="264" r="6" fill="#5b21b6"/>
+  <text x="184" y="290" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">हर Node सीधे जुड़ा (सबसे सुरक्षित)</text>
+
+  <!-- Tree -->
+  <rect x="316" y="186" width="200" height="115" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="416" y="208" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#9f1239">5. Tree Topology</text>
+  <line x1="416" y1="224" x2="376" y2="246" stroke="#f43f5e" stroke-width="2"/>
+  <line x1="416" y1="224" x2="456" y2="246" stroke="#f43f5e" stroke-width="2"/>
+  <line x1="376" y1="246" x2="356" y2="268" stroke="#f43f5e" stroke-width="2"/>
+  <line x1="376" y1="246" x2="396" y2="268" stroke="#f43f5e" stroke-width="2"/>
+  <circle cx="416" cy="224" r="6" fill="#9f1239"/>
+  <circle cx="376" cy="246" r="6" fill="#f43f5e"/><circle cx="456" cy="246" r="6" fill="#f43f5e"/>
+  <circle cx="356" cy="268" r="5" fill="#f43f5e"/><circle cx="396" cy="268" r="5" fill="#f43f5e"/>
+  <text x="416" y="290" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Bus + Star (पेड़ जैसा ढाँचा)</text>
+
+</svg>

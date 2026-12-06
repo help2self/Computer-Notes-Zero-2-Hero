@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" role="img" aria-label="Cyber Security का आधार: CIA Triad व Encryption">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="298" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Cyber Security का आधार: CIA Triad व Encryption</text>
+  
+  <!-- Left: CIA Triad -->
+  <rect x="24" y="54" width="265" height="224" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="156" y="80" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#312e81">1. CIA Triad (3 स्तंभ)</text>
+
+  <polygon points="156,96 240,210 72,210" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="156" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">Security</text>
+
+  <rect x="96" y="92" width="120" height="28" rx="6" fill="#4f46e5"/>
+  <text x="156" y="111" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#fff">Confidentiality (गोपनीयता)</text>
+
+  <rect x="34" y="218" width="115" height="44" rx="6" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="91" y="238" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#065f46">Integrity</text>
+  <text x="91" y="254" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="11" fill="#475569">डेटा में छेड़छाड़ न हो</text>
+
+  <rect x="164" y="218" width="115" height="44" rx="6" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="221" y="238" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#92400e">Availability</text>
+  <text x="221" y="254" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="11" fill="#475569">समय पर डेटा मिले</text>
+
+  <!-- Right: Encryption -->
+  <rect x="308" y="54" width="268" height="224" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="442" y="80" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#065f46">2. Cryptography (Encryption)</text>
+
+  <rect x="326" y="98" width="232" height="42" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="442" y="124" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#0f172a">Plaintext: "HELLO"</text>
+
+  <line x1="442" y1="140" x2="442" y2="168" stroke="#4f46e5" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="505" y="158" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#4f46e5">Encrypt 🔐</text>
+
+  <rect x="326" y="172" width="232" height="42" rx="8" fill="#fff1f2" stroke="#f43f5e"/>
+  <text x="442" y="198" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="700" fill="#9f1239">Ciphertext: "X9#kL2@"</text>
+
+  <text x="442" y="240" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#0f172a">Symmetric = 1 Key (AES)</text>
+  <text x="442" y="260" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#0f172a">Asymmetric = Public + Private Key (RSA)</text>
+
+</svg>

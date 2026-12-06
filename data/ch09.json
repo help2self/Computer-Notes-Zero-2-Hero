@@ -23,6 +23,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch09-cia-triad-encryption.svg",
+                  "alt": "CIA Triad and Cryptography Encryption Diagram",
+                  "cap": "चित्र 9.1: Cyber Security का CIA Triad और Encryption की कार्यप्रणाली"
+                }
+              ]
+            },
+            {
               "l": "Exam Points",
               "c": "1F3864",
               "n": [
@@ -979,6 +990,17 @@
                 {
                   "k": "li",
                   "h": "<b>WhatsApp पर .apk फ़ाइल:</b> 'शादी का कार्ड' या 'बिजली बिल' के नाम पर भेजी गई <code>.apk</code> फ़ाइल इंस्टॉल न करें — इससे फ़ोन हैक हो सकता है।"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch09-phishing-2fa-321.svg",
+                  "alt": "Phishing Red Flags, 2FA and 3-2-1 Backup Rule",
+                  "cap": "चित्र 9.2: Phishing पहचानें, 2FA लगाएँ और 3-2-1 Backup Rule अपनाएँ"
                 }
               ]
             }

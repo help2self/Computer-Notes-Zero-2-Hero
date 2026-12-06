@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" width="100%" role="img" aria-label="Input, Output व Both-Way Devices">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="308" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Input, Output व Both-Way Devices</text>
+  
+  <rect x="24" y="58" width="165" height="225" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="106" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#312e81">Input Devices</text>
+  <text x="106" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Keyboard</text>
+  <text x="106" y="140" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Mouse / Trackpad</text>
+  <text x="106" y="166" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Scanner / OCR</text>
+  <text x="106" y="192" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Microphone</text>
+  <text x="106" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Webcam / Barcode</text>
+  <text x="106" y="244" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Joystick / OMR</text>
+
+  <rect x="225" y="105" width="150" height="125" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="300" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#5b21b6">System Unit</text>
+  <text x="300" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">(CPU + RAM)</text>
+  <rect x="240" y="176" width="120" height="40" rx="6" fill="#ffffff" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="300" y="195" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#5b21b6">Both I/O:</text>
+  <text x="300" y="210" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">Touchscreen, Modem</text>
+
+  <rect x="411" y="58" width="165" height="225" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="493" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="15" font-weight="700" fill="#065f46">Output Devices</text>
+  <text x="493" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Monitor (Soft Copy)</text>
+  <text x="493" y="140" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Printer (Hard Copy)</text>
+  <text x="493" y="166" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Speaker / Headphone</text>
+  <text x="493" y="192" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Projector</text>
+  <text x="493" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Plotter (Maps/CAD)</text>
+  <text x="493" y="244" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" fill="#1e293b">• Braille Reader</text>
+
+  <line x1="189" y1="168" x2="221" y2="168" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="375" y1="168" x2="407" y2="168" stroke="#10b981" stroke-width="2.5" marker-end="url(#arr-g)"/>
+
+</svg>

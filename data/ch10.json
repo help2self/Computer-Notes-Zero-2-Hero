@@ -220,6 +220,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch10-ai-ml-dl-genai.svg",
+                  "alt": "AI, Machine Learning, Deep Learning and Generative AI Hierarchy",
+                  "cap": "चित्र 10.1: AI, Machine Learning, Deep Learning और Generative AI का संबंध"
+                }
+              ]
+            },
+            {
               "l": "📘 सरल परिभाषा",
               "c": "1F3864",
               "n": [
@@ -1129,6 +1140,17 @@
                       "टेबल और 3 आसान स्टेप्स में"
                     ]
                   ]
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch10-prompt-formula.svg",
+                  "alt": "4 Golden Rules of Prompt Engineering and AI Hallucination Warning",
+                  "cap": "चित्र 10.2: Prompt Engineering का 4-Step फॉर्मूला (Role + Task + Context + Format)"
                 }
               ]
             }

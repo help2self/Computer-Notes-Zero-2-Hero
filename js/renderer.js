@@ -94,6 +94,9 @@ function renderNodes(nodes, ctxKey) {
       out += `<div class="tw"><table>${(n.r || []).map((row, ri) =>
         `<tr>${row.map(c => `<${n.hd && ri === 0 ? "th" : "td"}>${c}</${n.hd && ri === 0 ? "th" : "td"}>`).join("")}</tr>`
       ).join("")}</table></div>`;
+    } else if (n.k === "fig") {
+      flush();
+      out += `<figure class="svg-fig"><img src="${escHtml(n.src)}" alt="${escHtml(n.alt || "")}" loading="lazy">${n.cap ? `<figcaption>${n.cap}</figcaption>` : ""}</figure>`;
     }
   });
   flush();

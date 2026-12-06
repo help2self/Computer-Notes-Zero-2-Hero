@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="100%" role="img" aria-label="Mail Merge की कार्यप्रणाली (3 मुख्य भाग)">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="268" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">Mail Merge की कार्यप्रणाली (3 मुख्य भाग)</text>
+  
+  <rect x="24" y="68" width="155" height="115" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="101" y="96" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">1. Main Document</text>
+  <text x="101" y="120" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">Letter / Certificate</text>
+  <text x="101" y="142" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#4f46e5">«Name», «RollNo»</text>
+  <text x="101" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(समान ढाँचा)</text>
+
+  <text x="197" y="132" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="22" font-weight="700" fill="#4f46e5">+</text>
+
+  <rect x="215" y="68" width="155" height="115" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="292" y="96" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#92400e">2. Data Source</text>
+  <text x="292" y="120" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">Excel / Contact List</text>
+  <text x="292" y="142" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#92400e">Amit, Priya, Rahul...</text>
+  <text x="292" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(बदलने वाला डेटा)</text>
+
+  <line x1="370" y1="126" x2="412" y2="126" stroke="#10b981" stroke-width="3" marker-end="url(#arr-g)"/>
+
+  <rect x="418" y="68" width="158" height="115" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="497" y="96" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">3. Merged Output</text>
+  <text x="497" y="120" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#1e293b">100+ अलग-अलग</text>
+  <text x="497" y="142" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" fill="#065f46">Letters / Emails</text>
+  <text x="497" y="164" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" fill="#475569">(1 क्लिक में तैयार!)</text>
+
+  <text x="300" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="13" font-weight="600" fill="#475569">उपयोग: Admission Letters, Admit Cards, Fee Receipts, Invitations</text>
+
+</svg>

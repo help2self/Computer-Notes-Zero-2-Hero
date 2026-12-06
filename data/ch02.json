@@ -542,6 +542,17 @@
             },
             {
               "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch02-booting-process.svg",
+                  "alt": "Windows Booting Process (Power On, BIOS/POST, OS Load, Desktop)",
+                  "cap": "चित्र 2.1: Windows Booting Process — Power On से Desktop तैयार होने तक"
+                }
+              ]
+            },
+            {
+              "l": "",
               "c": "",
               "n": [
                 {
@@ -1506,6 +1517,17 @@
             },
             {
               "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch02-desktop-anatomy.svg",
+                  "alt": "Windows Desktop, Taskbar and Application Window Anatomy",
+                  "cap": "चित्र 2.2: Windows Desktop, Start Menu, Taskbar और Application Window के मुख्य भाग"
+                }
+              ]
+            },
+            {
+              "l": "",
               "c": "",
               "n": [
                 {
@@ -2159,6 +2181,17 @@
                 {
                   "k": "li",
                   "h": " Path समझते हुए Copy, Move, Rename, Delete कर सकेंगे।"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch02-file-explorer-tree.svg",
+                  "alt": "File Explorer Drive, Folder and Path Structure",
+                  "cap": "चित्र 2.3: File Explorer में Drive, Folder, Sub-folder और File Path की संरचना"
                 }
               ]
             },

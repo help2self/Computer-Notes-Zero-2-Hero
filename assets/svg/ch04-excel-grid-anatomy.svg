@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="100%" role="img" aria-label="MS Excel Grid, Name Box व Formula Bar">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="318" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="300" y="30" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="18" font-weight="700" fill="#0f172a">MS Excel Grid, Name Box व Formula Bar</text>
+  
+  <!-- Name Box & Formula Bar -->
+  <rect x="24" y="54" width="100" height="36" rx="6" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="74" y="77" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">B4</text>
+  <rect x="136" y="54" width="440" height="36" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="150" y="77" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">fx   =SUM(B1:B3)</text>
+  <text x="74" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#4f46e5">Name Box</text>
+  <text x="356" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="12" font-weight="700" fill="#065f46">Formula Bar (असली Formula यहाँ दिखता है)</text>
+
+  <!-- Grid -->
+  <rect x="24" y="122" width="60" height="34" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <rect x="84" y="122" width="164" height="34" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <text x="166" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">A</text>
+  <rect x="248" y="122" width="164" height="34" fill="#c7d2fe" stroke="#4f46e5"/>
+  <text x="330" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">B (Column)</text>
+  <rect x="412" y="122" width="164" height="34" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <text x="494" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#0f172a">C</text>
+
+  <!-- Rows -->
+  <rect x="24" y="156" width="60" height="34" fill="#e2e8f0" stroke="#cbd5e1"/><text x="54" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700">1</text>
+  <rect x="84" y="156" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="166" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">Hindi</text>
+  <rect x="248" y="156" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="330" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">80</text>
+  <rect x="412" y="156" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="494" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">Pass</text>
+
+  <rect x="24" y="190" width="60" height="34" fill="#e2e8f0" stroke="#cbd5e1"/><text x="54" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700">2</text>
+  <rect x="84" y="190" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="166" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">English</text>
+  <rect x="248" y="190" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="330" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">75</text>
+  <rect x="412" y="190" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="494" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">Pass</text>
+
+  <rect x="24" y="224" width="60" height="34" fill="#e2e8f0" stroke="#cbd5e1"/><text x="54" y="246" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700">3</text>
+  <rect x="84" y="224" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="166" y="246" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">Math</text>
+  <rect x="248" y="224" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="330" y="246" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">90</text>
+  <rect x="412" y="224" width="164" height="34" fill="#fff" stroke="#cbd5e1"/><text x="494" y="246" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14">Pass</text>
+
+  <rect x="24" y="258" width="60" height="36" fill="#c7d2fe" stroke="#4f46e5"/><text x="54" y="281" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#312e81">4</text>
+  <rect x="84" y="258" width="164" height="36" fill="#fff" stroke="#cbd5e1"/><text x="166" y="281" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700">Total</text>
+  <rect x="248" y="258" width="164" height="36" fill="#ecfdf5" stroke="#10b981" stroke-width="2.5"/><text x="330" y="281" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="700" fill="#065f46">245 (Active Cell)</text>
+  <rect x="412" y="258" width="164" height="36" fill="#fff" stroke="#cbd5e1"/>
+
+</svg>

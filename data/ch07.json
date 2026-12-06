@@ -23,6 +23,17 @@
               ]
             },
             {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch07-email-anatomy.svg",
+                  "alt": "Email Structure and To, CC, BCC Difference",
+                  "cap": "चित्र 7.1: Email की बनावट और To, CC तथा BCC में अंतर"
+                }
+              ]
+            },
+            {
               "l": "Exam Points",
               "c": "1F3864",
               "n": [
@@ -947,6 +958,17 @@
                 {
                   "k": "p",
                   "h": "UMANG = <b>U</b>nified <b>M</b>obile <b>A</b>pplication for <b>N</b>ew-age <b>G</b>overnance; एक ही App में अनेक सरकारी सेवाएँ।"
+                }
+              ]
+            },
+            {
+              "l": "",
+              "n": [
+                {
+                  "k": "fig",
+                  "src": "assets/svg/ch07-egov-ecosystem.svg",
+                  "alt": "India e-Governance Ecosystem: UMANG and DigiLocker",
+                  "cap": "चित्र 7.2: भारत की प्रमुख e-Governance सेवाएँ — UMANG App और DigiLocker"
                 }
               ]
             },
