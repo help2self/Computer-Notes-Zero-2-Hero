@@ -71,6 +71,11 @@ function formatAns(html, qid) {
   return html;
 }
 
+function isShortcutTable(n) {
+  const head = (n.r && n.r[0]) ? n.r[0].join(" ") : "";
+  return n.hd && /shortcut|key|शॉर्टकट|कुंजी/i.test(head) && (n.r || []).length >= 3;
+}
+
 function renderNodes(nodes, ctxKey) {
   let out = "";
   let ulBuf = "";
@@ -91,9 +96,16 @@ function renderNodes(nodes, ctxKey) {
       out += r.includes('class="quiz-widget"') ? r : `<p>${r}</p>`;
     } else if (n.k === "tb") {
       flush();
+      const isSc = isShortcutTable(n);
+      out += `<div class="tw-wrap${isSc ? " has-selftest" : ""}">`;
+      if (isSc) {
+        out += `<div class="tw-bar"><button type="button" data-selftest="1" class="selftest-btn">🎴 Self-Test (उत्तर छिपाएँ)</button></div>`;
+      }
       out += `<div class="tw"><table>${(n.r || []).map((row, ri) =>
-        `<tr>${row.map(c => `<${n.hd && ri === 0 ? "th" : "td"}>${c}</${n.hd && ri === 0 ? "th" : "td"}>`).join("")}</tr>`
-      ).join("")}</table></div>`;
+        `<tr${isSc && ri > 0 ? ' class="st-row"' : ""}>${row.map((c, ci) =>
+          `<${n.hd && ri === 0 ? "th" : "td"}${isSc && ri > 0 && ci > 0 ? ' class="st-ans"' : ""}>${c}</${n.hd && ri === 0 ? "th" : "td"}>`
+        ).join("")}</tr>`
+      ).join("")}</table></div></div>`;
     } else if (n.k === "fig") {
       flush();
       out += `<figure class="svg-fig"><img src="${escHtml(n.src)}" alt="${escHtml(n.alt || "")}" loading="lazy">${n.cap ? `<figcaption>${n.cap}</figcaption>` : ""}</figure>`;
@@ -104,13 +116,30 @@ function renderNodes(nodes, ctxKey) {
 }
 
 export function renderBlocks(blocks, ctxKey) {
-  return (blocks || []).map((b, bi) => {
+  const html = (blocks || []).map((b, bi) => {
     const lbl = b.l || "";
     const bk = `${ctxKey}-${bi}`;
     if (/answer key|उत्तर/i.test(lbl) && (b.n || []).length) {
       return `<details class="callout c-ok"><summary class="ct" style="cursor:pointer">${lbl}</summary><div style="margin-top:0.5rem">${renderNodes(b.n, bk)}</div></details>`;
     }
-    if (lbl) return `<div class="callout ${toneClass(lbl)}"><b class="ct">${lbl}</b>${renderNodes(b.n, bk)}</div>`;
+    if (lbl) {
+      const isSteps = /practical|steps|project/i.test(lbl);
+      return `<div class="callout ${toneClass(lbl)}"${isSteps ? ' data-steps-block="1"' : ""}><b class="ct">${lbl}</b>${renderNodes(b.n, bk)}</div>`;
+    }
     return renderNodes(b.n, bk);
   }).join("");
+
+  // Count rendered interactive quiz widgets in this topic to show a live Score & Retry bar
+  const matches = [...html.matchAll(/data-qid="([^"]+)"/g)].map(m => m[1]);
+  if (matches.length >= 2) {
+    const answered = matches.filter(id => !!state.quizAnswers[id]).length;
+    const right = matches.filter(id => !!state.quizCorrectMap[id]).length;
+    const bar = `
+      <div class="quiz-score-bar" data-qids="${matches.join(",")}">
+        <span>🎯 <b>स्कोर: ${right} / ${matches.length}</b> ${answered ? `(${answered} हल किए)` : "(अभ्यास शुरू करें)"}</span>
+        ${answered ? `<button type="button" data-qreset="${ctxKey}" class="btn">🔄 दोबारा अभ्यास करें</button>` : ""}
+      </div>`;
+    return html + bar;
+  }
+  return html;
 }

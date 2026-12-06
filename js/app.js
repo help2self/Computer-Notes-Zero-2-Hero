@@ -99,11 +99,56 @@ async function renderSidebar() {
   }).join("") || `<p style="padding:1rem;font-size:0.8rem;color:var(--text-muted)">इस फ़िल्टर में कोई अध्याय नहीं है।</p>`;
 }
 
-async function renderChapter() {
+let revMode = false;
+
+async function renderQuickRevision(ch) {
+  const container = document.getElementById("main-container");
+  const figs = [];
+  const keyCallouts = [];
+  (ch.secs || []).forEach((s, si) => {
+    (s.items || []).forEach((it, ii) => {
+      (it.b || []).forEach((b, bi) => {
+        const lbl = b.l || "";
+        (b.n || []).forEach(n => {
+          if (n.k === "fig") figs.push({ ...n, sec: plainText(s.t) });
+        });
+        if (/🎯|📘|🔑|📌|important|remember|definition|परिभाषा|formula|सारांश|summary/i.test(lbl)) {
+          keyCallouts.push({ lbl, html: renderBlocks([b], `${ch.id}-rev-${si}-${ii}-${bi}`), sec: plainText(s.t) });
+        }
+      });
+    });
+  });
+
+  container.innerHTML = `
+    <div class="card">
+      <div class="ch-header">
+        <div>
+          <small style="color:var(--primary);font-weight:700">⚡ 1-MINUTE QUICK REVISION</small>
+          <h2>${ch.icon} ${ch.title}</h2>
+          <p class="subtitle" style="display:block">${figs.length} Visual Diagrams · ${keyCallouts.length} Key Points</p>
+        </div>
+        <button type="button" data-rev-toggle="0" class="btn primary">← वापस Notes पर जाएँ</button>
+      </div>
+      ${figs.length ? `
+        <h3 style="margin:1rem 0 0.5rem">🖼️ Visual Diagrams (${figs.length})</h3>
+        <div class="prose-notes">
+          ${figs.map(f => `<figure class="svg-fig"><img src="${f.src}" alt="${escHtml(f.alt || "")}" loading="lazy"><figcaption>${f.cap || f.alt}</figcaption></figure>`).join("")}
+        </div>` : ""}
+      ${keyCallouts.length ? `
+        <h3 style="margin:1rem 0 0.5rem">🎯 मुख्य बिंदु व परिभाषाएँ (${keyCallouts.length})</h3>
+        <div class="prose-notes">${keyCallouts.map(c => c.html).join("")}</div>` : ""}
+      <div class="nav-footer">
+        <button type="button" data-rev-toggle="0" class="btn primary">← वापस Notes पर जाएँ</button>
+      </div>
+    </div>`;
+}
+
+async function renderChapter(skipScroll = false) {
   resetQuizSeq();
   const container = document.getElementById("main-container");
   container.innerHTML = `<div class="card">लोड हो रहा है...</div>`;
   const ch = await loadChapter(state.chId);
+  if (revMode) return renderQuickRevision(ch);
   const chIdx = IDX.findIndex(c => c.id === state.chId);
   const prevCh = chIdx > 0 ? IDX[chIdx - 1] : null;
   const nextCh = chIdx < IDX.length - 1 ? IDX[chIdx + 1] : null;
@@ -133,6 +178,7 @@ async function renderChapter() {
         <div style="min-width:9rem;text-align:right">
           <div class="stats-text">${dcCh} / ${totCh} topics done</div>
           <div class="progress-track"><div class="progress-fill" style="width:${totCh ? Math.round(100 * dcCh / totCh) : 0}%"></div></div>
+          <button type="button" data-rev-toggle="1" class="btn" style="margin-top:0.45rem;font-size:0.74rem;padding:0.28rem 0.6rem">⚡ Quick Revision</button>
         </div>
       </div>
       ${secPills}
@@ -144,9 +190,14 @@ async function renderChapter() {
           const isDone = !!state.done[k];
           const isBm = !!state.bookmarks[k];
           const noteTxt = state.notes[k] || "";
-          const hasQA = (it.b || []).some(b => /उत्तर|answer/i.test(b.l || "") || (b.n || []).some(n => (n.h || "").includes("✅")));
-          const hasPr = (it.b || []).some(b => /practical|steps|project/i.test(b.l || ""));
+          const bodyHtml = renderBlocks(it.b, k);
+          const qCount = (bodyHtml.match(/class="quiz-widget"/g) || []).length;
+          const hasQA = qCount > 0 || (it.b || []).some(b => /उत्तर|answer/i.test(b.l || "") || (b.n || []).some(n => (n.h || "").includes("✅")));
+          const hasPr = !hasQA && (it.b || []).some(b => /practical|steps|project/i.test(b.l || ""));
           const openAttr = (state.focusItem === ii || (state.focusItem === null && ii === 0)) ? " open" : "";
+          const badgeHtml = hasQA
+            ? `<button type="button" data-jump="quiz" data-ii="${ii}" class="pill quiz pill-btn" title="सीधे Quiz पर जाएँ">❓ Quiz${qCount > 1 ? ` (${qCount})` : ""}</button>`
+            : (hasPr ? `<button type="button" data-jump="steps" data-ii="${ii}" class="pill steps pill-btn" title="सीधे Steps पर जाएँ">🛠️ Steps</button>` : "");
           return `
             <details id="topic-${ii}" class="topic-card ${isDone ? "is-done" : ""}"${openAttr}>
               <summary class="topic-summary">
@@ -156,13 +207,12 @@ async function renderChapter() {
                 </div>
                 <div class="badges">
                   ${noteTxt ? '<span class="pill">📝</span>' : ""}
-                  ${hasQA ? '<span class="pill quiz">❓ Quiz</span>' : ""}
-                  ${hasPr ? '<span class="pill steps">🛠️ Steps</span>' : ""}
+                  ${badgeHtml}
                   ${isDone ? '<span style="color:var(--ok);font-weight:700">✓</span>' : ""}
                 </div>
               </summary>
               <div class="topic-body">
-                <div class="prose-notes">${renderBlocks(it.b, k)}</div>
+                <div class="prose-notes">${bodyHtml}</div>
                 <div class="topic-actions">
                   <div style="display:flex;gap:0.4rem">
                     <button type="button" data-bm="${k}" class="btn ${isBm ? "saved" : ""}">${isBm ? "⭐ Saved" : "☆ Bookmark"}</button>
@@ -184,7 +234,7 @@ async function renderChapter() {
       </div>
     </div>`;
 
-  if (state.focusItem !== null) {
+  if (state.focusItem !== null && !skipScroll) {
     const el = document.getElementById(`topic-${state.focusItem}`);
     if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
   }
@@ -280,7 +330,12 @@ function switchView(view) {
 
 function toggleMobileMenu(open) {
   document.getElementById("sidebar").classList.toggle("open", open);
-  document.getElementById("sidebar-backdrop").classList.toggle("hidden", !open);
+  document.addEventListener("click", e => {
+  const row = e.target.closest(".tw-wrap.selftest-on .st-row");
+  if (row) row.classList.toggle("revealed");
+});
+
+document.getElementById("sidebar-backdrop").classList.toggle("hidden", !open);
 }
 
 // Event Delegation for crisp performance
@@ -300,7 +355,7 @@ document.addEventListener("click", async e => {
     return renderSidebar();
   }
   if (t.dataset.ch) {
-    state.chId = t.dataset.ch; state.secIdx = 0; state.focusItem = null;
+    revMode = false; state.chId = t.dataset.ch; state.secIdx = 0; state.focusItem = null;
     saveState(); renderSidebar(); renderChapter(); toggleMobileMenu(false); return;
   }
   if (t.dataset.jch) {
@@ -308,15 +363,60 @@ document.addEventListener("click", async e => {
     saveState(); switchView("practice"); renderSidebar(); renderChapter(); toggleMobileMenu(false); return;
   }
   if (t.dataset.sec !== undefined) {
-    state.secIdx = Number(t.dataset.sec); state.focusItem = null;
+    revMode = false; state.secIdx = Number(t.dataset.sec); state.focusItem = null;
     saveState(); renderChapter(); window.scrollTo(0, 0); return;
   }
   if (t.dataset.mf) { state.modeFilter = t.dataset.mf; saveState(); return renderTopicsByMode(); }
+  if (t.dataset.revToggle !== undefined) {
+    revMode = (t.dataset.revToggle === "1");
+    renderChapter(true);
+    window.scrollTo(0, 0);
+    return;
+  }
+  if (t.dataset.jump) {
+    e.preventDefault();
+    e.stopPropagation();
+    const ii = Number(t.dataset.ii);
+    const card = document.getElementById(`topic-${ii}`);
+    if (card) {
+      card.open = true;
+      state.focusItem = ii;
+      const targetSel = t.dataset.jump === "quiz" ? ".quiz-widget, .ans-box, .quiz-score-bar" : "[data-steps-block]";
+      const target = card.querySelector(targetSel) || card;
+      setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "center" }), 40);
+    }
+    return;
+  }
+  if (t.dataset.selftest) {
+    const wrap = t.closest(".tw-wrap");
+    if (wrap) {
+      const on = wrap.classList.toggle("selftest-on");
+      t.textContent = on ? "👁️ उत्तर दिखाएँ (Self-Test चालू)" : "🎴 Self-Test (उत्तर छिपाएँ)";
+      wrap.querySelectorAll(".st-row.revealed").forEach(r => r.classList.remove("revealed"));
+    }
+    return;
+  }
+  if (t.dataset.qreset) {
+    const card = t.closest(".topic-card");
+    const bar = t.closest(".quiz-score-bar");
+    if (card) state.focusItem = Number(card.id.replace("topic-", ""));
+    if (bar && bar.dataset.qids) {
+      bar.dataset.qids.split(",").forEach(id => {
+        delete state.quizAnswers[id];
+        delete state.quizCorrectMap[id];
+      });
+      saveState(); updateHeaderStats(); renderChapter(true);
+      showToast("Quiz रीसेट हो गया — फिर से अभ्यास करें 🔄");
+    }
+    return;
+  }
   if (t.dataset.qopt) {
+    const card = t.closest(".topic-card");
+    if (card) state.focusItem = Number(card.id.replace("topic-", ""));
     const w = t.closest(".quiz-widget");
     state.quizAnswers[w.dataset.qid] = t.dataset.qopt;
     state.quizCorrectMap[w.dataset.qid] = (t.dataset.qopt === w.dataset.correct);
-    saveState(); updateHeaderStats(); renderChapter();
+    saveState(); updateHeaderStats(); renderChapter(true);
     showToast(t.dataset.qopt === w.dataset.correct ? "सही उत्तर! 🎉" : "गलत उत्तर — सही जवाब देखें");
     return;
   }
@@ -324,7 +424,7 @@ document.addEventListener("click", async e => {
     const k = t.dataset.bm;
     if (state.bookmarks[k]) { delete state.bookmarks[k]; showToast("Bookmark हटाया गया"); }
     else { state.bookmarks[k] = 1; showToast("Bookmark किया गया ⭐"); }
-    saveState(); return renderChapter();
+    saveState(); const card = t.closest(".topic-card"); if (card) state.focusItem = Number(card.id.replace("topic-", "")); return renderChapter(true);
   }
   if (t.dataset.ntoggle) {
     const box = document.querySelector(`[data-nbox="${t.dataset.ntoggle}"]`);
@@ -335,14 +435,14 @@ document.addEventListener("click", async e => {
     const k = t.dataset.nsave;
     const val = (document.querySelector(`[data-ninput="${k}"]`)?.value || "").trim();
     if (val) state.notes[k] = val; else delete state.notes[k];
-    saveState(); showToast("Note सेव हो गया 📝"); return renderChapter();
+    const card = t.closest(".topic-card"); if (card) state.focusItem = Number(card.id.replace("topic-", "")); saveState(); showToast("Note सेव हो गया 📝"); return renderChapter(true);
   }
   if (t.dataset.done) {
     const k = t.dataset.done;
     if (state.done[k]) delete state.done[k]; else { state.done[k] = 1; showToast("Marked as Done ✓"); }
-    saveState(); updateHeaderStats(); renderSidebar(); return renderChapter();
+    const card = t.closest(".topic-card"); if (card) state.focusItem = Number(card.id.replace("topic-", "")); saveState(); updateHeaderStats(); renderSidebar(); return renderChapter(true);
   }
-  if (t.id === "prev-btn") {
+  if (t.id === "prev-btn") { revMode = false;
     const chIdx = IDX.findIndex(c => c.id === state.chId);
     if (state.secIdx > 0) state.secIdx--;
     else if (chIdx > 0) {
@@ -352,7 +452,7 @@ document.addEventListener("click", async e => {
     }
     state.focusItem = null; saveState(); renderSidebar(); renderChapter(); window.scrollTo(0, 0); return;
   }
-  if (t.id === "next-btn") {
+  if (t.id === "next-btn") { revMode = false;
     const chIdx = IDX.findIndex(c => c.id === state.chId);
     const cur = await loadChapter(state.chId);
     if (state.secIdx < (cur.secs || []).length - 1) state.secIdx++;
